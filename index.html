@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aniket Sutar — Embedded Systems Engineer portfolio, Pune, India.">
+<title>Aniket Sutar | Embedded Systems Engineer</title>
+<style>
+:root{--bg:#080d18;--surface:#101827;--surface2:#141f31;--line:#25334a;--text:#edf3ff;--muted:#9eacc2;--accent:#67a5ff;--accent2:#8b7bff;--cyan:#4bd7e8;--green:#48d6a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(70,104,190,.18),transparent 34rem),var(--bg);color:var(--text);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 42px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(137,163,207,.13)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}.brand-icon{width:37px;height:37px;border-radius:11px;display:grid;place-items:center;color:#a8c9ff;background:linear-gradient(145deg,#263d69,#18243a);border:1px solid #40577e;font-size:20px}.brand small{display:block;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.5px}.navlinks{display:flex;align-items:center;gap:21px;font-size:12px;color:#c4cee0}.navlinks a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:9px;background:linear-gradient(110deg,#397fe9,#7265e9);font-weight:700;font-size:12px;border:1px solid #658fe7;box-shadow:0 8px 22px rgba(68,107,214,.18);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.ghost{background:#141f31;border-color:#33445f;box-shadow:none}
+.hero{min-height:550px;padding:76px 0 55px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.availability{display:inline-flex;align-items:center;gap:8px;color:#70e0b3;background:rgba(47,193,135,.09);border:1px solid rgba(72,214,160,.22);padding:6px 11px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1px}.dot{width:7px;height:7px;background:#48d6a0;border-radius:50%;box-shadow:0 0 12px #48d6a0}
+h1{font-size:clamp(43px,6vw,69px);line-height:1.06;letter-spacing:-2.7px;margin:19px 0 8px}h1 span{background:linear-gradient(100deg,#77b6ff,#9c8cff);background-clip:text;color:transparent}.role{font-size:21px;font-weight:700;color:#c5d3ec;margin:0 0 15px}.hero-copy{color:var(--muted);max-width:610px;font-size:15px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:21px 0}.chip{font-size:11px;color:#c7d8f4;border:1px solid #2a3b57;background:#121e30;padding:5px 10px;border-radius:6px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}
+.visual{height:355px;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #293c5d;border-radius:24px;background:radial-gradient(circle at 50% 45%,rgba(72,119,222,.28),transparent 40%),linear-gradient(145deg,#131f34,#0b1220);box-shadow:0 25px 65px #0005}
+.visual:before,.visual:after{content:"";position:absolute;inset:25px;border:1px solid rgba(103,165,255,.13);border-radius:20px;transform:rotate(12deg)}.visual:after{transform:rotate(-12deg)}
+.circuit{position:absolute;width:255px;height:255px;border:1px dashed rgba(104,174,255,.45);border-radius:50%;animation:spin 28s linear infinite}.circuit:before,.circuit:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#76b9ff;box-shadow:0 0 18px #76b9ff}.circuit:before{top:23px;left:35px}.circuit:after{bottom:20px;right:38px}
+.processor{z-index:1;width:155px;height:155px;border-radius:24px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#243f70,#111d34);border:1px solid #6386c5;box-shadow:0 0 50px rgba(86,145,255,.25),inset 0 0 25px rgba(116,164,255,.12);transform:rotate(-7deg)}.processor b{display:block;font-size:37px;color:#9bc5ff;line-height:1.2}.processor strong{display:block;font-size:12px;letter-spacing:2px}.processor small{color:#a8bde4;font-size:10px}.float{position:absolute;padding:8px 11px;border-radius:8px;background:#17263d;border:1px solid #344a6b;color:#c7dcff;font-size:10px;box-shadow:0 8px 20px #0005}.f1{top:35px;left:25px}.f2{right:22px;top:82px}.f3{bottom:37px;left:36px}.f4{bottom:44px;right:30px}@keyframes spin{to{transform:rotate(360deg)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:0 0 28px}.stat{padding:17px 18px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#121e30,#0e1726)}.stat b{display:block;font-size:22px;color:#b5ceff}.stat span{font-size:11px;color:var(--muted)}
+section{padding:38px 0;scroll-margin-top:85px}.section-top{margin-bottom:20px}.kicker{color:#8faee6;font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:800}.section-top h2{font-size:29px;letter-spacing:-.8px;margin:3px 0}.section-top p{color:var(--muted);font-size:13px;margin:0}
+.panel{background:linear-gradient(145deg,rgba(19,30,48,.98),rgba(13,22,36,.98));border:1px solid var(--line);border-radius:15px;box-shadow:0 14px 35px #0002}
+.about-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:14px}.about{padding:25px}.about p{color:var(--muted);margin:0}.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.checks span{font-size:12px;color:#c8d6eb}.checks span:before{content:"✓";color:var(--green);font-weight:900;margin-right:9px}
+.workstyle{padding:24px;display:flex;flex-direction:column;justify-content:center}.workstyle h3{font-size:18px;margin:7px 0}.workstyle p{color:var(--muted);font-size:13px;margin:0}.mini-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.mini-tags span{font-size:10px;padding:4px 8px;background:#1a2940;border-radius:5px;color:#b9c9e4}
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill{padding:20px;min-height:145px}.skill h3{font-size:14px;margin:7px 0}.skill p{font-size:12px;color:var(--muted);margin:0}.skill-icon{font-size:23px;color:#9fc1ff}
+.timeline{padding:25px 25px 25px 30px;position:relative}.timeline:before{content:"";position:absolute;left:17px;top:29px;bottom:28px;width:2px;background:#405d8a}.timeline-item{position:relative;padding-left:19px}.timeline-item:before{content:"";position:absolute;left:-18px;top:8px;width:10px;height:10px;border-radius:50%;background:#81b5ff;box-shadow:0 0 0 4px #263b5d}.timeline h3{margin:0;font-size:17px}.meta{font-size:11px;color:#9dbcf0;margin:3px 0 12px}.timeline ul{margin:0;padding-left:18px;color:var(--muted);font-size:13px}
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project{padding:22px}.project-number{font-size:10px;color:#89a9df;letter-spacing:1px}.project h3{margin:5px 0 8px;font-size:18px}.project p{color:var(--muted);font-size:13px;margin:0}.project .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tags span{font-size:10px;padding:4px 8px;border-radius:5px;background:#1b2b45;color:#b9cef2}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.info{padding:23px}.info h3{margin:0 0 8px;font-size:16px}.info p,.info li{font-size:13px;color:var(--muted)}.info ul{margin:0;padding-left:18px}
+.contact{padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.contact h2{font-size:31px;line-height:1.2;margin:8px 0}.contact h2 span{color:#9bbaff}.contact p{color:var(--muted);font-size:13px}.contact-details{display:grid;gap:12px;font-size:13px;color:var(--muted);overflow-wrap:anywhere}.contact-details b{display:inline-block;width:78px;color:#edf3ff}.placeholder{color:#8faee6;font-style:italic}
+footer{border-top:1px solid rgba(137,163,207,.13);padding:22px 0 34px;color:#7f8da5;font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;align-items:center}
+@media(max-width:900px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:28px;padding-top:55px}.visual{max-width:600px;width:100%;margin:auto}.about-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.container{width:calc(100% - 28px)}nav{height:67px}.hero{padding-top:42px}.visual{height:290px}.processor{width:130px;height:130px}.circuit{width:215px;height:215px}.skillgrid,.project-grid,.twocol,.contact{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat b{font-size:19px}.section-top h2{font-size:25px}.foot{flex-direction:column;align-items:flex-start}}
+
+.gl{position:absolute;inset:0;z-index:1;cursor:grab;touch-action:pan-y}.gl:active{cursor:grabbing}.gl canvas{width:100%!important;height:100%!important;display:block}.float{z-index:2;pointer-events:none}.hint{position:absolute;z-index:2;left:50%;bottom:10px;transform:translateX(-50%);font-size:10px;color:#7f93b5;letter-spacing:.5px;pointer-events:none;white-space:nowrap}
+.nogl{display:grid;place-items:center;color:var(--muted);font-size:12px}
+.model-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.model{overflow:hidden}.gl-wrap{position:relative;height:340px;background:radial-gradient(circle at 50% 45%,rgba(72,119,222,.26),transparent 55%),linear-gradient(145deg,#131f34,#0b1220);border-bottom:1px solid var(--line)}.model-info{padding:20px 22px 22px}.model-info h3{margin:0 0 6px;font-size:18px}.model-info p{margin:0;color:var(--muted);font-size:13px}.model-info .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+@media(max-width:900px){.model-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.gl-wrap{height:290px}}
+</style></head>
+<body>
+<header><div class="container"><nav>
+<a class="brand" href="#home"><span class="brand-icon">⌘</span><span>Aniket Sutar<small>EMBEDDED SYSTEMS ENGINEER</small></span></a>
+<div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#models">3D Models</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#contact">Contact Me ↗</a>
+</nav></div></header>
+<main class="container">
+<section class="hero" id="home">
+<div><div class="availability"><span class="dot"></span> OPEN TO EMBEDDED & ELECTRONICS CORE OPPORTUNITIES</div>
+<h1>Hi, I'm<br>Aniket Sutar<span>.</span></h1><div class="role">Embedded Systems Engineer</div>
+<p class="hero-copy">Electronics and Telecommunication Engineering graduate with 1.8 years of professional experience in system design, software interface development and industrial asset-tracking solutions. Interested in embedded systems, firmware and electronics design.</p>
+<div class="chips"><span class="chip">C / Embedded C</span><span class="chip">C++</span><span class="chip">Microcontrollers</span><span class="chip">ARM Cortex</span><span class="chip">UART · SPI · I2C</span></div>
+<div class="hero-actions"><a class="btn" href="#projects">Explore Projects ↗</a><a class="btn ghost" href="#contact">Get In Touch</a><a class="btn" href="Aniket_Sutar_Resume.pdf" download="Aniket_Sutar_Resume.pdf">↓ Download Resume</a></div></div>
+<div class="visual" aria-label="Interactive 3D microcontroller chip on a circuit board"><div class="gl" id="gl-hero"></div><span class="float f1">C / C++</span><span class="float f2">ARM Cortex</span><span class="float f3">UART · SPI · I2C</span><span class="float f4">Firmware</span><span class="hint">⟲ Drag to rotate</span></div>
+</section>
+<div class="stats"><div class="stat"><b>1.8 Years</b><span>Professional experience</span></div><div class="stat"><b>1 Project</b><span>Featured industry project</span></div><div class="stat"><b>7.40 / 10</b><span>Engineering CGPA</span></div><div class="stat"><b>Pune</b><span>Maharashtra · India</span></div></div>
+<section id="about"><div class="section-top"><div class="kicker">A little introduction</div><h2>About Me</h2><p>Electronics background with industry exposure to an asset-tracking product.</p></div>
+<div class="about-grid"><div class="panel about"><p>I'm an Electronics and Telecommunication Engineering graduate with 1.8 years of professional experience as a Design and Manufacturing Engineer at lvlAlpha Pvt. Ltd. I contributed to the Tool Tag Management System (TTMS) through system design and software interface coding. My technical foundation includes C programming, Embedded C fundamentals, C++, microcontroller concepts, peripheral interfacing and hardware–software integration. I am familiar with BLE, RFID, UWB technologies and UART, SPI and I2C communication protocols. I have completed Advanced Embedded Systems training at TechnoScripts Embedded System Institute, Pune, and am currently strengthening my knowledge of ARM Cortex-M, STM32, timers, interrupts and RTOS fundamentals.</p>
+<div class="checks"><span>System design contribution</span><span>Software interface development</span><span>Hardware–software integration</span><span>Continuous technical learning</span></div></div>
+<div class="panel workstyle"><div class="kicker">How I work</div><h3>Understand. Build. Validate.</h3><p>I like breaking requirements into practical system workflows, understanding hardware and connectivity concepts, and improving solutions through structured learning and testing.</p><div class="mini-tags"><span>Problem solving</span><span>System thinking</span><span>Documentation</span><span>Team collaboration</span></div></div></div></section>
+<section id="models"><div class="section-top"><div class="kicker">Interactive 3D</div><h2>3D Hardware Showcase</h2><p>Drag to rotate each model. Illustrative 3D renders of embedded hardware and a classic embedded application.</p></div>
+<div class="model-grid">
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-board"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>STM32-style Microcontroller Board</h3><p>A 3D model of an ARM Cortex-M development board: LQFP microcontroller, crystal, USB connector, status LEDs and GPIO headers.</p><div class="tags"><span>ARM Cortex-M</span><span>GPIO</span><span>UART · SPI · I2C</span><span>Timers · Interrupts</span></div></div></article>
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-drone"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>Quadcopter Drone</h3><p>A 3D quadcopter with spinning propellers. Drones are a classic embedded application: flight controller MCU, IMU sensing, PID control loops and motor ESCs.</p><div class="tags"><span>Flight Controller</span><span>IMU</span><span>PID Control</span><span>PWM · ESC</span></div></div></article>
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-uno"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>Arduino Uno-style Board</h3><p>A 3D model of the classic prototyping board: ATmega328 chip, USB-B and DC jack, crystal, reset button and digital/analog headers.</p><div class="tags"><span>ATmega328</span><span>Arduino</span><span>GPIO</span><span>ADC · PWM</span></div></div></article>
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-sonar"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>Ultrasonic Sensor (HC-SR04 style)</h3><p>Twin-transducer distance sensor used for obstacle detection and level measurement with trigger/echo timing.</p><div class="tags"><span>Trigger · Echo</span><span>Timers</span><span>Distance Sensing</span></div></div></article>
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-servo"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>Servo Motor</h3><p>Hobby servo with a sweeping horn, driven by PWM signals, and widely used in robotics and control projects.</p><div class="tags"><span>PWM</span><span>Actuator</span><span>Robotics</span></div></div></article>
+<article class="panel model"><div class="gl-wrap"><div class="gl" id="gl-bread"></div><span class="hint">⟲ Drag to rotate</span></div><div class="model-info"><h3>Breadboard LED Circuit</h3><p>Prototyping breadboard with blinking LEDs, current-limiting resistors and jumper wires, the basic way to test GPIO output.</p><div class="tags"><span>GPIO Output</span><span>Resistors</span><span>Prototyping</span></div></div></article>
+</div></section>
+<section id="skills"><div class="section-top"><div class="kicker">Tools of the trade</div><h2>Technical Skills</h2><p>Technologies and concepts from my current Naukri resume.</p></div>
+<div class="skillgrid">
+<div class="panel skill"><div class="skill-icon">⌨</div><h3>Programming</h3><p>C (Intermediate), Embedded C fundamentals, C++</p></div>
+<div class="panel skill"><div class="skill-icon">▦</div><h3>Embedded Systems</h3><p>Microcontroller concepts, Arduino basics, peripheral interfacing, hardware–software integration</p></div>
+<div class="panel skill"><div class="skill-icon">⚙</div><h3>Core Concepts</h3><p>Pointers, arrays, structures, bitwise operations, memory fundamentals, GPIO concepts</p></div>
+<div class="panel skill"><div class="skill-icon">⌁</div><h3>Communication</h3><p>UART, SPI and I2C fundamentals; BLE, RFID and UWB system concepts</p></div>
+<div class="panel skill"><div class="skill-icon">⌘</div><h3>Development Tools</h3><p>Git, GitHub, VS Code and Postman</p></div>
+<div class="panel skill"><div class="skill-icon">↗</div><h3>Currently Building</h3><p>ARM Cortex-M, STM32, timers, interrupts and RTOS fundamentals</p></div>
+</div></section>
+<section id="experience"><div class="section-top"><div class="kicker">Where I've contributed</div><h2>Professional Experience</h2></div>
+<div class="panel timeline"><div class="timeline-item"><h3>Design and Manufacturing Engineer · lvlAlpha Pvt. Ltd.</h3><div class="meta">March 2025 — November 2026 · 1 year 8 months</div><ul><li>Contributed to system design and design/manufacturing activities for the Tool Tag Management System (TTMS), an industrial tool and asset-tracking solution.</li><li>Wrote code for the software interface, translating system requirements into user-facing screens and workflows.</li><li>Worked with the TTMS system architecture, which integrates BLE-enabled smart tags with RFID and UWB-based location-tracking technologies.</li><li>Reviewed technical specifications covering device identification, motion and tamper monitoring, battery status, adaptive sleep/wake and OTA update concepts.</li><li>Gained system-level understanding of live asset status, inventory search, tool allocation, handover and audit-log workflows.</li></ul></div></div></section>
+<section id="projects"><div class="section-top"><div class="kicker">Selected work</div><h2>Featured Project</h2><p>Industry project contribution described in my resume.</p></div>
+<div class="project-grid"><article class="panel project"><div class="project-number">01 · INDUSTRIAL ASSET TRACKING</div><h3>Tool Tag Management System (TTMS)</h3><p>Industrial tool and asset-tracking solution designed to manage and monitor tools using smart-tag technology. Contributed to system-level workflows and software interface development.</p><div class="tags"><span>BLE</span><span>RFID</span><span>UWB</span><span>System Design</span><span>Interface Coding</span><span>Hardware–Software Integration</span></div><p style="margin-top:13px">System capabilities described in the resume include live asset status, inventory search, tool allocation and handover, audit logs, role-based access and CSV import/export.</p></article>
+<article class="panel project"><div class="project-number">02 · ADD YOUR NEXT PROJECT</div><h3 class="placeholder">[Project title goes here]</h3><p>[Add your own project description, microcontroller or board used, sensors, communication protocols, your implementation work and results.]</p><div class="tags"><span>[MCU / Board]</span><span>[Sensors]</span><span>[Protocol]</span></div><p style="margin-top:13px" class="placeholder">[Add project repository or demo link]</p></article></div>
+<p style="font-size:11px;color:var(--muted);margin-top:10px">Note: TTMS is presented as system design and interface contribution. Individual firmware development is not claimed.</p></section>
+<section id="education"><div class="section-top"><div class="kicker">Academic background</div><h2>Education & Certification</h2></div><div class="twocol">
+<div class="panel info"><div class="kicker">2020 — 2024</div><h3>Bachelor of Engineering (B.E.)</h3><p><b style="color:var(--text)">Electronics and Telecommunication Engineering</b><br>Zeal College of Engineering and Research, Pune<br>Savitribai Phule Pune University (SPPU)</p><p><b style="color:var(--text)">CGPA · 7.40 / 10</b></p></div>
+<div class="panel info"><div class="kicker">Professional learning</div><h3>Advanced Embedded Systems Course</h3><p>TechnoScripts Embedded System Institute, Pune.</p><p class="placeholder">[Add certificate image or credential link later]</p></div></div></section>
+<section id="contact"><div class="section-top"><div class="kicker">Have an opportunity?</div><h2>Let's build something<br><span style="color:#9bbaff">meaningful together.</span></h2><p>Open to Embedded Systems Engineer, Embedded Software Engineer and Electronics Design Engineer opportunities.</p></div>
+<div class="panel contact"><div><div class="kicker">Get in touch</div><h2>Connect with me</h2><p>Feel free to reach out regarding suitable opportunities, engineering projects or collaboration.</p><a class="btn" href="mailto:aniketsutr60@gmail.com">✉ Contact Me</a></div>
+<div class="contact-details"><div>✉ <b>Email</b><a href="mailto:aniketsutr60@gmail.com">aniketsutr60@gmail.com</a></div><div>☎ <b>Mobile</b><a href="tel:+917410736792">+91 7410736792</a></div><div>⌖ <b>Location</b>Pune, Maharashtra · India</div><div>in <b>LinkedIn</b><span class="placeholder">[Add your LinkedIn URL]</span></div><div>⌘ <b>GitHub</b><span class="placeholder">[Add your GitHub URL]</span></div><div>↓ <b>Resume</b><a href="Aniket_Sutar_Resume.pdf" download="Aniket_Sutar_Resume.pdf">Download PDF ↗</a></div></div></div></section>
+</main>
+<footer><div class="container foot"><span>© <span id="year"></span> Aniket Sutar</span><span>Embedded Systems Engineer · Pune, India</span><a href="#home">Back to top ↑</a></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var T=window.THREE;
+function fail(id){var e=document.getElementById(id);if(e){e.classList.add('nogl');e.textContent='3D preview needs WebGL / internet'}}
+if(!T){['gl-hero','gl-board','gl-drone','gl-uno','gl-sonar','gl-servo','gl-bread'].forEach(fail);return}
+function M(c,o){return new T.MeshStandardMaterial(Object.assign({color:c,roughness:.5,metalness:.3},o||{}))}
+function box(w,h,d,m,x,y,z){var b=new T.Mesh(new T.BoxGeometry(w,h,d),m);b.position.set(x||0,y||0,z||0);return b}
+function cyl(rt,rb,h,m,x,y,z,seg){var c=new T.Mesh(new T.CylinderGeometry(rt,rb,h,seg||24),m);c.position.set(x||0,y||0,z||0);return c}
+function tex(lines,w,h,bg,fg){
+  var c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d');
+  x.fillStyle=bg;x.fillRect(0,0,w,h);x.fillStyle=fg;x.textAlign='center';x.textBaseline='middle';
+  lines.forEach(function(l,i){x.font=l.font;x.fillStyle=l.color||fg;x.fillText(l.t,w/2,l.y)});
+  var t=new T.CanvasTexture(c);t.anisotropy=4;return t}
+var gold=M(0xf0c85e,{metalness:.6,roughness:.3,emissive:0x3a2a05}),silver=M(0xc9d1dc,{metalness:.9,roughness:.28}),black=M(0x14171e,{roughness:.4});
+
+/* ---- QFP microcontroller chip ---- */
+function qfp(s,n,labelLines){
+  var g=new T.Group(),h=s*.16,pl=s*.2,pw=s*.032,pt=s*.022;
+  g.add(box(s,h,s,M(0x15181f,{roughness:.35,metalness:.2}),0,0,0));
+  var top=new T.Mesh(new T.PlaneGeometry(s*.92,s*.92),new T.MeshStandardMaterial({map:tex(labelLines,512,512,'#15181f','#cfd8e6'),roughness:.45,metalness:.1}));
+  top.rotation.x=-Math.PI/2;top.position.y=h/2+.002;g.add(top);
+  var dot=cyl(s*.035,s*.035,.01,M(0x9aa5b5),-s*.38,h/2+.004,s*.38,16);g.add(dot);
+  var side=new T.Group(),span=s*.84;
+  for(var i=0;i<n;i++){var o=-span/2+i*span/(n-1);
+    side.add(box(pw,pt,pl,gold,o,-h*.25,-(s/2+pl/2-.01)));
+    side.add(box(pw,pt,pl*.55,gold,o,-h*.5+pt/2,-(s/2+pl+pl*.27-.02)))}
+  for(var k=0;k<4;k++){var c=side.clone();c.rotation.y=k*Math.PI/2;g.add(c)}
+  return g}
+function chipLabel(){return[{t:'STM32',font:'bold 90px Arial',y:190,color:'#8fc2ff'},{t:'F103C8T6',font:'bold 52px Arial',y:270},{t:'ARM® Cortex®-M3',font:'36px Arial',y:330,color:'#8b9bb5'},{t:'72 MHz · 64 KB',font:'30px Arial',y:380,color:'#8b9bb5'}]}
+
+function buildHero(){
+  var g=new T.Group();
+  g.add(box(5.2,.2,5.2,M(0x0d3b63,{roughness:.55,metalness:.2}),0,-.45,0));
+  var tm=new T.MeshStandardMaterial({color:0x2ee6ff,emissive:0x1aa9c4,emissiveIntensity:.9});
+  var chip=qfp(2.6,12,chipLabel());chip.position.y=-.2;g.add(chip);
+  var half=2.6*.42;
+  for(var k=0;k<4;k++){var sg=new T.Group();
+    for(var i=0;i<12;i++){var o=-half+i*(half*2)/11;sg.add(box(.05,.015,.75,tm,o,-.34,-(1.3+.52+.33)))}
+    sg.rotation.y=k*Math.PI/2;g.add(sg)}
+  // pads / vias
+  for(var j=0;j<8;j++){var a=j/8*Math.PI*2;g.add(cyl(.09,.09,.03,gold,Math.cos(a)*2.2,-.33,Math.sin(a)*2.2,16))}
+  g.rotation.x=.5;
+  return{group:g}}
+
+/* ---- Dev board ---- */
+function buildBoard(){
+  var g=new T.Group();
+  var pcbTex=tex([{t:'STM32 DEV BOARD',font:'bold 64px Arial',y:60,color:'#cfe3ff'}],600,120,'#1747a0','#cfe3ff');
+  var pcb=box(6,.14,2.2,M(0x1747a0,{roughness:.55,metalness:.15}),0,0,0);g.add(pcb);
+  var pl=new T.Mesh(new T.PlaneGeometry(1.5,.3),new T.MeshStandardMaterial({map:pcbTex,roughness:.6}));pl.rotation.x=-Math.PI/2;pl.position.set(1.9,.075,.64);g.add(pl);
+  var chip=qfp(1.15,12,chipLabel());chip.position.set(.4,.16,-.1);g.add(chip);
+  // header rows
+  for(var r=0;r<2;r++){var z=r?-.98:.98;
+    for(var i=0;i<20;i++){var x=-2.55+i*.27;
+      g.add(box(.2,.2,.2,black,x,.17,z));
+      g.add(cyl(.026,.026,.5,gold,x,.31,z,8));g.add(cyl(.026,.026,.3,gold,x,-.2,z,8))}}
+  // USB
+  g.add(box(.62,.3,.78,silver,-2.82,.22,0));
+  g.add(box(.12,.16,.56,black,-3.13,.22,0));
+  // crystal
+  g.add(box(.5,.14,.22,silver,1.55,.14,-.35));
+  g.add(box(.5,.04,.22,M(0x888e99,{metalness:.8}),1.55,.22,-.35));
+  // LEDs
+  g.add(box(.2,.08,.14,new T.MeshStandardMaterial({color:0x33ff99,emissive:0x22dd77,emissiveIntensity:1.4}),-1.7,.12,.5));
+  g.add(box(.2,.08,.14,new T.MeshStandardMaterial({color:0xff4455,emissive:0xff2233,emissiveIntensity:1.3}),-1.7,.12,.2));
+  // reset button
+  g.add(box(.4,.12,.4,silver,-1.7,.13,-.4));g.add(cyl(.12,.12,.08,black,-1.7,.23,-.4,16));
+  // SMD parts
+  var cm=M(0xb48a4a,{metalness:.5}),rm=M(0x222222);
+  [[-.9,.45],[-.9,.15],[-.9,-.15],[-.6,.45],[1.6,.35],[1.9,.35],[1.9,.0],[1.3,.45],[2.3,-.3],[2.3,.1],[-.2,.5],[-.2,-.5]].forEach(function(p,i){g.add(box(.17,.06,.1,i%2?cm:rm,p[0],.1,p[1]))});
+  // mounting holes
+  [[-2.8,-.88],[2.8,-.88],[2.8,.88],[-2.8,.88]].forEach(function(p){});
+  g.rotation.x=.55;g.scale.setScalar(.92);
+  return{group:g}}
+
+/* ---- Quadcopter ---- */
+function buildDrone(){
+  var g=new T.Group(),props=[];
+  var shell=M(0x20293a,{roughness:.35,metalness:.5}),carbon=M(0x101319,{roughness:.5,metalness:.4}),accent=M(0x3a82ff,{roughness:.3,metalness:.6});
+  g.add(box(1.3,.3,1.7,shell,0,0,0));
+  var dome=new T.Mesh(new T.SphereGeometry(.62,32,16,0,Math.PI*2,0,Math.PI/2),shell);dome.scale.set(1,.55,1.25);dome.position.y=.15;g.add(dome);
+  g.add(box(.9,.05,.9,accent,0,.5,0));
+  g.add(box(.5,.03,.5,M(0x0a0c10),0,.535,0));
+  g.add(box(1.1,.2,.9,M(0xff9a2e,{roughness:.5}),0,-.25,0)); // battery
+  // camera gimbal
+  g.add(box(.4,.22,.3,black,0,-.15,.95));
+  var lens=cyl(.12,.12,.12,M(0x0a1830,{metalness:.9,roughness:.1}),0,-.15,1.12,24);lens.rotation.x=Math.PI/2;g.add(lens);
+  g.add(new T.Mesh(new T.SphereGeometry(.07,16,12),new T.MeshStandardMaterial({color:0x4ba3ff,emissive:0x2266ff,emissiveIntensity:1})).translateX(0).translateY(-.15).translateZ(1.19));
+  // arms + motors + props
+  var disc=new T.MeshBasicMaterial({color:0x8fc2ff,transparent:true,opacity:.1,side:T.DoubleSide});
+  [45,135,225,315].forEach(function(deg,i){
+    var a=deg*Math.PI/180,front=(deg===45||deg===315),R=2.15;
+    var cx=Math.cos(a),cz=Math.sin(a);
+    var arm=box(R,.12,.24,carbon,cx*R/2,0,cz*R/2);arm.rotation.y=-a;g.add(arm);
+    var m=cyl(.3,.3,.34,accent,cx*R,.06,cz*R,32);g.add(m);
+    g.add(cyl(.22,.22,.06,M(0x0a0c10),cx*R,.26,cz*R,32));
+    var p=new T.Group();p.position.set(cx*R,.36,cz*R);
+    p.add(cyl(.07,.07,.1,silver,0,0,0,16));
+    var b=box(2.0,.03,.2,M(0xdde5f0,{roughness:.4}),0,0,0);p.add(b);
+    var disk=new T.Mesh(new T.CircleGeometry(1,40),disc);disk.rotation.x=-Math.PI/2;disk.position.y=-.01;p.add(disk);
+    p.userData.dir=i%2?1:-1;props.push(p);g.add(p);
+    // LED
+    var led=new T.Mesh(new T.SphereGeometry(.07,12,10),new T.MeshStandardMaterial({color:front?0x33ff99:0xff3344,emissive:front?0x22dd77:0xff2233,emissiveIntensity:1.5}));
+    led.position.set(cx*(R-.5),.1,cz*(R-.5));g.add(led);
+    // leg
+    var leg=cyl(.04,.04,.8,carbon,cx*1.0,-.45,cz*1.0,8);g.add(leg)});
+  // skids
+  [-1,1].forEach(function(s){var sk=cyl(.05,.05,2.4,carbon,s*1.0,-.85,0,10);sk.rotation.x=Math.PI/2;g.add(sk)});
+  g.rotation.x=.35;
+  return{group:g,update:function(t){
+    props.forEach(function(p){p.rotation.y+=p.userData.dir*.7});
+    g.position.y=Math.sin(t*1.8)*.12}}}
+
+
+/* ---- Arduino Uno style ---- */
+function buildUno(){
+  var g=new T.Group(),teal=M(0x0a7f8c,{roughness:.5,metalness:.15});
+  g.add(box(6.2,.14,4.5,teal,0,0,0));
+  var lt=new T.Mesh(new T.PlaneGeometry(2.2,.5),new T.MeshStandardMaterial({map:tex([{t:'ARDUINO UNO',font:'bold 70px Arial',y:60,color:'#ffffff'}],640,120,'#0a7f8c','#fff'),roughness:.6}));lt.rotation.x=-Math.PI/2;lt.position.set(.6,.075,.6);g.add(lt);
+  g.add(box(1.2,.8,1.3,silver,-2.75,.47,-1.1));            // USB-B
+  g.add(box(1.2,.7,1.1,black,-2.75,.42,1.3));              // DC jack
+  // ATmega328 DIP28
+  g.add(box(1.7,.28,.55,black,.9,.21,-.3));
+  for(var i=0;i<14;i++){[-1,1].forEach(function(s){g.add(box(.05,.06,.14,silver,.2+i*.108,.1,-.3+s*.32))})}
+  g.add(box(.45,.1,.2,silver,-.5,.12,-.8));                 // crystal
+  g.add(cyl(.2,.2,.2,silver,-1.2,.2,.3,20));                // cap
+  g.add(box(.5,.12,.5,silver,-1.3,.13,-1.5));g.add(cyl(.14,.14,.08,new T.MeshStandardMaterial({color:0xcc2233}),-1.3,.23,-1.5,16)); // reset
+  g.add(box(.5,.25,.5,black,1.6,.2,1.2));                   // regulator
+  // headers (digital top, analog+power bottom)
+  function header(n,x0,z){for(var i=0;i<n;i++){var x=x0+i*.27;g.add(box(.22,.4,.22,black,x,.27,z));g.add(cyl(.025,.025,.35,gold,x,.6,z,8))}}
+  header(10,-.7,-2.05);header(8,1.95,-2.05);header(8,-.4,2.05);header(6,1.85,2.05);
+  // LEDs
+  g.add(box(.18,.07,.12,new T.MeshStandardMaterial({color:0x33ff99,emissive:0x22dd77,emissiveIntensity:1.4}),2.4,.11,.4));
+  g.add(box(.18,.07,.12,new T.MeshStandardMaterial({color:0xffbb33,emissive:0xff9911,emissiveIntensity:1.2}),2.4,.11,.7));
+  // ICSP
+  [-1,0,1].forEach(function(a){[0,1].forEach(function(b){g.add(cyl(.03,.03,.3,gold,2.65+a*.1,.2,-.6+b*.1,8))})});
+  g.rotation.x=.5;g.scale.setScalar(.82);
+  return{group:g}}
+
+/* ---- Ultrasonic sensor ---- */
+function buildSonar(){
+  var g=new T.Group();
+  g.add(box(4.6,2.2,.12,M(0x1747a0,{roughness:.5,metalness:.15}),0,0,0));
+  [-1.2,1.2].forEach(function(x){
+    var o=cyl(.82,.82,.7,silver,x,.1,.4,40);o.rotation.x=Math.PI/2;g.add(o);
+    var i=cyl(.64,.64,.05,M(0x2a2f38,{roughness:.8,metalness:.4}),x,.1,.77,40);i.rotation.x=Math.PI/2;g.add(i);
+    for(var r=1;r<4;r++){var ring=new T.Mesh(new T.TorusGeometry(r*.16,.012,6,32),M(0x555c68));ring.position.set(x,.1,.8);g.add(ring)}
+    g.add(cyl(.82,.82,.12,M(0x9aa3b0,{metalness:.9,roughness:.3}),x,.1,.08,40).rotateX(Math.PI/2))});
+  g.add(box(.7,.5,.14,black,0,.3,.12));                        // IC
+  g.add(box(.5,.18,.14,silver,0,-.5,.12));                     // crystal
+  [-.45,-.15,.15,.45].forEach(function(x,i){g.add(box(.2,.45,.2,black,x,-1.15,0));g.add(cyl(.03,.03,.55,gold,x,-1.5,0,8))});
+  g.rotation.x=-.12;g.scale.setScalar(.95);
+  return{group:g,update:function(t){g.rotation.z=Math.sin(t*1.2)*.04}}}
+
+/* ---- Servo motor ---- */
+function buildServo(){
+  var g=new T.Group(),blue=M(0x2a63c9,{roughness:.45,metalness:.25});
+  g.add(box(2.4,1.3,1.0,blue,0,0,0));
+  g.add(box(3.6,.1,1.0,blue,0,.3,0));                          // tabs
+  [-1.55,1.55].forEach(function(x){g.add(cyl(.09,.09,.14,black,x,.3,0,12))});
+  g.add(cyl(.46,.46,.3,blue,.6,.78,0,32));
+  g.add(cyl(.3,.3,.3,blue,-.1,.78,0,32));
+  g.add(cyl(.17,.17,.35,silver,.6,1.05,0,24));
+  var horn=new T.Group();horn.position.set(.6,1.28,0);
+  horn.add(box(1.9,.08,.3,M(0xf4f6fa,{roughness:.5}),.35,0,0));
+  horn.add(cyl(.28,.28,.08,M(0xf4f6fa,{roughness:.5}),0,0,0,24));
+  for(var i=0;i<4;i++)horn.add(cyl(.045,.045,.1,black,.45+i*.3,0,0,10));
+  g.add(horn);
+  [[0xff8a1f,.2],[0xcc2222,0],[0x6b3b1d,-.2]].forEach(function(w){
+    g.add(box(1.3,.08,.08,M(w[0],{roughness:.6}),-1.9,-.1,w[1]))});
+  g.position.y=-.5;g.rotation.x=.45;
+  return{group:g,update:function(t){horn.rotation.y=Math.sin(t*1.6)*.9}}}
+
+/* ---- Breadboard + LED circuit ---- */
+function buildBread(){
+  var g=new T.Group(),leds=[];
+  g.add(box(5.8,.3,3.8,M(0xeee9dc,{roughness:.7,metalness:0}),0,0,0));
+  g.add(box(5.4,.02,.18,M(0xcfc9b8),0,.16,0));                  // groove
+  g.add(box(5.4,.02,.06,M(0xdd2233),0,.16,1.38));g.add(box(5.4,.02,.06,M(0x2255dd),0,.16,1.12));
+  g.add(box(5.4,.02,.06,M(0xdd2233),0,.16,-1.12));g.add(box(5.4,.02,.06,M(0x2255dd),0,.16,-1.38));
+  var rows=[-1.3,-1.1,-.9,-.7,-.5,.5,.7,.9,1.1,1.3],cols=26,N=rows.length*cols+4*20;
+  var im=new T.InstancedMesh(new T.BoxGeometry(.07,.03,.07),M(0x2a2a2a,{roughness:.9,metalness:0}),N),d=new T.Object3D(),k=0;
+  for(var r=0;r<rows.length;r++)for(var c=0;c<cols;c++){d.position.set(-2.5+c*.2,.165,rows[r]*.62*1+ (rows[r]>0?.0:0));d.updateMatrix();im.setMatrixAt(k++,d.matrix)}
+  [-1.6,-1.0,1.0,1.6].forEach(function(z){for(var c=0;c<20;c++){d.position.set(-2.2+c*.23,.165,z*.85);d.updateMatrix();im.setMatrixAt(k++,d.matrix)}});
+  g.add(im);
+  var ledCols=[[0xff2233,-1.6],[0x33ff88,-.2],[0xffcc22,1.2]];
+  ledCols.forEach(function(l,i){
+    var x=l[1],mat=new T.MeshStandardMaterial({color:l[0],emissive:l[0],emissiveIntensity:1,transparent:true,opacity:.92,roughness:.2});
+    var body=cyl(.15,.15,.32,mat,x,.35,.55,20);g.add(body);
+    var dome=new T.Mesh(new T.SphereGeometry(.15,20,12,0,Math.PI*2,0,Math.PI/2),mat);dome.position.set(x,.51,.55);g.add(dome);
+    g.add(cyl(.17,.17,.04,mat,x,.2,.55,20));
+    g.add(cyl(.02,.02,.2,silver,x-.05,.18,.55,6));g.add(cyl(.02,.02,.2,silver,x+.05,.18,.55,6));
+    // resistor
+    var rx=x,rm=M(0xd8c39a,{roughness:.6});
+    var rb=cyl(.07,.07,.4,rm,rx,.3,-.7,16);rb.rotation.z=Math.PI/2;g.add(rb);
+    [0xaa3322,0x222222,0xcc7a22,0xcdb54a].forEach(function(c,j){var b=cyl(.075,.075,.04,M(c),rx-.14+j*.09,.3,-.7,16);b.rotation.z=Math.PI/2;g.add(b)});
+    g.add(cyl(.015,.015,.3,silver,rx-.34,.2,-.7,6));g.add(cyl(.015,.015,.3,silver,rx+.34,.2,-.7,6));
+    leds.push({m:mat,p:i*2.1})});
+  // jumper wires
+  function wire(x1,z1,x2,z2,c){var dx=x2-x1,dz=z2-z1,L=Math.sqrt(dx*dx+dz*dz);
+    var w=cyl(.035,.035,L,M(c,{roughness:.5}),(x1+x2)/2,.45,(z1+z2)/2,8);w.rotation.z=Math.PI/2;w.rotation.y=-Math.atan2(dz,dx);
+    w.rotation.order='YXZ';g.add(w);
+    [[x1,z1],[x2,z2]].forEach(function(p){g.add(cyl(.035,.035,.35,M(c),p[0],.3,p[1],8))})}
+  wire(-1.6,.15,-1.6,-1.1,0x2255dd);
+  wire(1.2,1.05,-.2,1.05,0xdd2233);
+  wire(-.2,-1.05,1.2,-1.05,0x333333);
+  // battery pack
+  g.add(box(1.3,.55,.8,M(0x22262e),2.9+.0,.4,1.0+.0).translateX(-.0));
+  g.rotation.x=.55;g.scale.setScalar(.88);
+  return{group:g,update:function(t){leds.forEach(function(l){var v=Math.sin(t*3+l.p)>0?1.6:.15;l.m.emissiveIntensity+=(v-l.m.emissiveIntensity)*.25})}}}
+
+/* ---- generic viewer ---- */
+function viewer(id,build,o){
+  var el=document.getElementById(id);if(!el)return;
+  var r;try{r=new T.WebGLRenderer({antialias:true,alpha:true})}catch(e){fail(id);return}
+  r.setPixelRatio(Math.min(window.devicePixelRatio||1,2));el.appendChild(r.domElement);
+  var sc=new T.Scene(),cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,o.cy,o.cz);cam.lookAt(0,0,0);
+  sc.add(new T.AmbientLight(0x9fb4d8,.7));
+  var d=new T.DirectionalLight(0xffffff,1.15);d.position.set(4,7,5);sc.add(d);
+  var p1=new T.PointLight(0x4b8bff,1.1,30);p1.position.set(-6,3,-3);sc.add(p1);
+  var p2=new T.PointLight(0x9b7bff,.8,30);p2.position.set(5,-2,6);sc.add(p2);
+  var pivot=new T.Group(),m=build();pivot.add(m.group);sc.add(pivot);
+  pivot.rotation.y=o.ry||0;
+  var drag=false,lx=0,ly=0,vis=true;
+  el.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;ly=e.clientY;try{el.setPointerCapture(e.pointerId)}catch(_){}});
+  el.addEventListener('pointermove',function(e){if(!drag)return;pivot.rotation.y+=(e.clientX-lx)*.01;pivot.rotation.x=Math.max(-.9,Math.min(.9,pivot.rotation.x+(e.clientY-ly)*.006));lx=e.clientX;ly=e.clientY});
+  ['pointerup','pointercancel','pointerleave'].forEach(function(n){el.addEventListener(n,function(){drag=false})});
+  function size(){var w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  if(window.ResizeObserver)new ResizeObserver(size).observe(el);else window.addEventListener('resize',size);size();
+  if(window.IntersectionObserver)new IntersectionObserver(function(a){vis=a[0].isIntersecting}).observe(el);
+  var t0=performance.now();
+  (function loop(){requestAnimationFrame(loop);if(!vis)return;var t=(performance.now()-t0)/1000;
+    if(!drag)pivot.rotation.y+=o.speed||.006;if(m.update)m.update(t);r.render(sc,cam)})()}
+viewer('gl-hero',buildHero,{cy:6.4,cz:10.6,speed:.006});
+viewer('gl-board',buildBoard,{cy:4.2,cz:8.6,speed:.005,ry:-.5});
+viewer('gl-drone',buildDrone,{cy:4.4,cz:9.4,speed:.005,ry:.6});
+viewer('gl-uno',buildUno,{cy:4.6,cz:9.6,speed:.005,ry:-.4});
+viewer('gl-sonar',buildSonar,{cy:1.5,cz:9,speed:.006,ry:.4});
+viewer('gl-servo',buildServo,{cy:3.6,cz:8.4,speed:.006,ry:.5});
+viewer('gl-bread',buildBread,{cy:4.6,cz:9.8,speed:.004,ry:.3});
+})();
+</script>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
